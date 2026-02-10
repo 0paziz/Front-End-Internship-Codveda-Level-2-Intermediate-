@@ -1,0 +1,38 @@
+/* Custom brand colors */
+:root {
+  --brand-primary: #0755fd;   
+  --brand-accent: #ff9800;
+}
+
+
+.btn-primary {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  border-color: #0b5ed7;
+}
+
+
+.btn-outline-primary {
+  color: var(--brand-primary);
+  border-color: var(--brand-primary);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--brand-primary);
+  color: #fff;
+}
+
+
+.btn-outline-secondary {
+  color: var(--brand-accent);
+  border-color: var(--brand-accent);
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--brand-accent);
+  color: #fff;
+}
